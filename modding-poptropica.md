@@ -1,1 +1,1 @@
-TODO
+you will needed some tool that let you edit .swf files like jpex free flash decompiler
