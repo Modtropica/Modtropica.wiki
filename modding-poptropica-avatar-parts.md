@@ -12,3 +12,5 @@ the type is the avatar type, the valued type is
 * overshirt
 * pants
 * shirt
+* item
+the item type is special, it can have a ability stuff attach to it
